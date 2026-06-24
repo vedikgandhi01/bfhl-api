@@ -58,9 +58,9 @@ public class BfhlServiceImpl implements BfhlService {
 
         return ResponseDTO.builder()
                 .is_success(true)
-                .user_id("pranav_goyal_15062005")
-                .email("pranav1426.be23@chitkara.edu.in")
-                .roll_number("2310991426")
+                .user_id("vedik_gandhi_26082005")
+                .email("vedik0998.be23@chitkara.edu.in")
+                .roll_number("2310990998")
                 .odd_numbers(odd)
                 .even_numbers(even)
                 .alphabets(alphabets)
